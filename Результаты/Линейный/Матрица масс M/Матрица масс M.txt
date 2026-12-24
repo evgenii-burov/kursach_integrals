@@ -1,0 +1,5 @@
+M_1,1 = h*(15*R*gamma_1 + 5*R*gamma_2 + 3*gamma_1*h + 2*gamma_2*h)/60
+M_1,2 = h*(5*R*gamma_1 + 5*R*gamma_2 + 2*gamma_1*h + 3*gamma_2*h)/60
+
+M_2,1 = h*(5*R*gamma_1 + 5*R*gamma_2 + 2*gamma_1*h + 3*gamma_2*h)/60
+M_2,2 = h*(5*R*gamma_1 + 15*R*gamma_2 + 3*gamma_1*h + 12*gamma_2*h)/60

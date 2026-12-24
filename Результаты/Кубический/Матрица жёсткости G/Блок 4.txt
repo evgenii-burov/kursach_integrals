@@ -1,0 +1,5 @@
+G_1,1 = 27*(35*R*lambda_1 + 77*R*lambda_2 + 13*h*lambda_1 + 64*h*lambda_2)/(280*h)
+G_1,2 = -3*(119*R*lambda_1 + 763*R*lambda_2 + 57*h*lambda_1 + 706*h*lambda_2)/(560*h)
+
+G_2,1 = -3*(119*R*lambda_1 + 763*R*lambda_2 + 57*h*lambda_1 + 706*h*lambda_2)/(560*h)
+G_2,2 = (357*R*lambda_1 + 2751*R*lambda_2 + 257*h*lambda_1 + 2494*h*lambda_2)/(840*h)

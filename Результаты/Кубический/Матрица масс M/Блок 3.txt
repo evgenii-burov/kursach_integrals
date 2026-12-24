@@ -1,0 +1,5 @@
+M_1,1 = -3*h*(9*R*gamma_1 - R*gamma_2 + gamma_1*h - 2*gamma_2*h)/1120
+M_1,2 = -27*h*(R*gamma_1 + R*gamma_2 + gamma_2*h)/1120
+
+M_2,1 = h*(19*R*gamma_1 + 19*R*gamma_2 + 4*gamma_1*h + 15*gamma_2*h)/3360
+M_2,2 = -3*h*(-R*gamma_1 + 9*R*gamma_2 + gamma_1*h + 8*gamma_2*h)/1120
