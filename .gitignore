@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+.env/
+
+# LaTeX
+*.tex
+*.aux
+*.log
+*.synctex.gz
+*.pdf
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+.vs/
+
+# Временные файлы
+*.tmp
+*.bak
+*.swp
+
+# Системные файлы
+Thumbs.db
+Desktop.ini
+.DS_Store
